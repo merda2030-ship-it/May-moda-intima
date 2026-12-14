@@ -1,140 +1,144 @@
 {
- "produtos": [
-  {
-   "id": "produto-01",
-   "name": "[Nome do produto]",
-   "category": "sutia",
-   "price": null,
-   "sizes": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "image": "",
-   "description": "[Escreva aqui uma descrição curta da peça.]",
-   "composition": "[Composição do tecido]",
-   "colors": [],
-   "visible": true
-  },
-  {
-   "id": "produto-02",
-   "name": "[Nome do produto]",
-   "category": "conjunto",
-   "price": null,
-   "sizes": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "image": "",
-   "description": "[Escreva aqui uma descrição curta da peça.]",
-   "composition": "[Composição do tecido]",
-   "colors": [],
-   "visible": true
-  },
-  {
-   "id": "produto-03",
-   "name": "[Nome do produto]",
-   "category": "body",
-   "price": null,
-   "sizes": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "image": "",
-   "description": "[Escreva aqui uma descrição curta da peça.]",
-   "composition": "[Composição do tecido]",
-   "colors": [],
-   "visible": true
-  },
-  {
-   "id": "produto-04",
-   "name": "[Nome do produto]",
-   "category": "camisola",
-   "price": null,
-   "sizes": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "image": "",
-   "description": "[Escreva aqui uma descrição curta da peça.]",
-   "composition": "[Composição do tecido]",
-   "colors": [],
-   "visible": true
-  },
-  {
-   "id": "produto-05",
-   "name": "[Nome do produto]",
-   "category": "sutia",
-   "price": null,
-   "sizes": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "image": "",
-   "description": "[Escreva aqui uma descrição curta da peça.]",
-   "composition": "[Composição do tecido]",
-   "colors": [],
-   "visible": true
-  },
-  {
-   "id": "produto-06",
-   "name": "[Nome do produto]",
-   "category": "conjunto",
-   "price": null,
-   "sizes": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "image": "",
-   "description": "[Escreva aqui uma descrição curta da peça.]",
-   "composition": "[Composição do tecido]",
-   "colors": [],
-   "visible": true
-  },
-  {
-   "id": "produto-07",
-   "name": "[Nome do produto]",
-   "category": "body",
-   "price": null,
-   "sizes": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "image": "",
-   "description": "[Escreva aqui uma descrição curta da peça.]",
-   "composition": "[Composição do tecido]",
-   "colors": [],
-   "visible": true
-  },
-  {
-   "id": "produto-08",
-   "name": "[Nome do produto]",
-   "category": "camisola",
-   "price": null,
-   "sizes": [
-    "P",
-    "M",
-    "G",
-    "GG"
-   ],
-   "image": "",
-   "description": "[Escreva aqui uma descrição curta da peça.]",
-   "composition": "[Composição do tecido]",
-   "colors": [],
-   "visible": true
-  }
- ]
+  "produtos": [
+    {
+      "price": 10,
+      "composition": "composiçao legal",
+      "name": "Sutia Renda Legal",
+      "colors": [
+        "azul",
+        "branco",
+        "sla"
+      ],
+      "visible": true,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "id": "sutia-renda",
+      "image": "imagens/image.jpg",
+      "description": "top 10 sutias da fase da terra",
+      "category": "sutia"
+    },
+    {
+      "price": null,
+      "composition": "[Composição do tecido]",
+      "name": "[Nome do produto]",
+      "colors": [],
+      "visible": true,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "id": "produto-02",
+      "image": "",
+      "description": "[Escreva aqui uma descrição curta da peça.]",
+      "category": "conjunto"
+    },
+    {
+      "price": null,
+      "composition": "[Composição do tecido]",
+      "name": "[Nome do produto]",
+      "colors": [],
+      "visible": true,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "id": "produto-03",
+      "image": "",
+      "description": "[Escreva aqui uma descrição curta da peça.]",
+      "category": "body"
+    },
+    {
+      "price": null,
+      "composition": "[Composição do tecido]",
+      "name": "[Nome do produto]",
+      "colors": [],
+      "visible": true,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "id": "produto-04",
+      "image": "",
+      "description": "[Escreva aqui uma descrição curta da peça.]",
+      "category": "camisola"
+    },
+    {
+      "price": null,
+      "composition": "[Composição do tecido]",
+      "name": "[Nome do produto]",
+      "colors": [],
+      "visible": true,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "id": "produto-05",
+      "image": "",
+      "description": "[Escreva aqui uma descrição curta da peça.]",
+      "category": "sutia"
+    },
+    {
+      "price": null,
+      "composition": "[Composição do tecido]",
+      "name": "[Nome do produto]",
+      "colors": [],
+      "visible": true,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "id": "produto-06",
+      "image": "",
+      "description": "[Escreva aqui uma descrição curta da peça.]",
+      "category": "conjunto"
+    },
+    {
+      "price": null,
+      "composition": "[Composição do tecido]",
+      "name": "[Nome do produto]",
+      "colors": [],
+      "visible": true,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "id": "produto-07",
+      "image": "",
+      "description": "[Escreva aqui uma descrição curta da peça.]",
+      "category": "body"
+    },
+    {
+      "price": null,
+      "composition": "[Composição do tecido]",
+      "name": "[Nome do produto]",
+      "colors": [],
+      "visible": true,
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "GG"
+      ],
+      "id": "produto-08",
+      "image": "",
+      "description": "[Escreva aqui uma descrição curta da peça.]",
+      "category": "camisola"
+    }
+  ]
 }
