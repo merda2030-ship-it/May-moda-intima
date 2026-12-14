@@ -12,3 +12,4 @@ $("#plus").onclick=()=>$("#quantity").textContent=++qty;$("#minus").onclick=()=>
 const buy=document.createElement("button");buy.type="button";buy.className="primary-button";buy.textContent="Pedir pelo WhatsApp";add.before(buy);add.textContent="Guardar na sacola";add.classList.add("outline");
 buy.onclick=()=>{const p=item();if(p)mayWhats("Olá, May! Tenho interesse nesta peça:\n\n"+mayLine(p)+"\nQuantidade: "+qty+(location.protocol.startsWith("http")?"\n"+location.href:""))};
 add.onclick=()=>{const p=item();if(!p)return;const all=JSON.parse(localStorage.getItem("may-cart")||"[]");for(let n=0;n<qty;n++)all.push(p);localStorage.setItem("may-cart",JSON.stringify(all));mayCart()}}
+if(product&&!product.colors.length){const c=document.querySelector("#detail-color");if(c)c.parentElement.style.display="none"}

@@ -60,3 +60,8 @@ footer{background:var(--bag);border-top-color:#141014}.footlinks small,.copyrigh
 .hero .eyebrow,.hero .muted,.hero-foot{opacity:calc(1 - var(--p,0)*.8)}
 .outline{margin-top:.6rem;background:transparent;color:var(--pink)}
 @media(max-width:620px){.visible nav{background:var(--bag)}}
+/* fundo de ponta a ponta nas páginas internas */
+.story-page,.product-page{max-width:none;margin:0;background:#ffdcf1}
+.story-page{padding-inline:max(var(--gutter),calc((100% - 1100px)/2 + var(--gutter)))}
+.product-page{padding-inline:max(var(--gutter),calc((100% - 1280px)/2 + var(--gutter)));min-height:100svh}
+.editorial{background:#ffeaf7}
