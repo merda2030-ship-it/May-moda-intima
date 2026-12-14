@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: SEU-USUARIO/may-moda-intima   # troque pelo seu repositório
+  repo: merda2030-ship-it/may-moda-intima   # troque pelo seu repositório
   branch: main
   base_url: https://may-moda-intima.SEU-SUBDOMINIO.workers.dev   # troque pelo endereço do site, sem barra no final
   auth_endpoint: api/auth
