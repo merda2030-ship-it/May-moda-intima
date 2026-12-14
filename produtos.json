@@ -22,10 +22,14 @@
       "category": "camisola"
     },
     {
-      "price": null,
-      "composition": "[Composição do tecido]",
-      "name": "[Nome do produto]",
-      "colors": [],
+      "price": 90,
+      "composition": "[Composição do tassdasfawedhrsfujdecido]",
+      "name": "cueca",
+      "colors": [
+        "azul",
+        "sei la",
+        "sei la2"
+      ],
       "visible": true,
       "sizes": [
         "P",
@@ -33,10 +37,10 @@
         "G",
         "GG"
       ],
-      "id": "produto-02",
-      "image": "",
-      "description": "[Escreva aqui uma descrição curta da peça.]",
-      "category": "conjunto"
+      "id": "produto-02-legal",
+      "image": "imagens/adfesgda.jpg",
+      "description": "oiufedifs0gjrg",
+      "category": "body"
     },
     {
       "price": null,
