@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: SEU-USUARIO/may-moda-intima   # troque pelo seu repositório
+  repo: merda2030-ship-it/may-moda-intima   # troque pelo seu repositório
   branch: main
 locale: pt
 media_folder: imagens
