@@ -1,0 +1,31 @@
+backend:
+  name: github
+  repo: SEU-USUARIO/may-moda-intima   # troque pelo seu repositório
+  branch: main
+locale: pt
+media_folder: imagens
+public_folder: imagens
+collections:
+  - name: loja
+    label: Loja
+    files:
+      - name: produtos
+        label: Produtos
+        file: produtos.json
+        fields:
+          - name: produtos
+            label: Produtos
+            label_singular: Produto
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - {name: id, label: "Código único (ex: sutia-renda-01)", widget: string, pattern: ["^[a-z0-9-]+$", "Use letras minúsculas, números e -"]}
+              - {name: name, label: Nome, widget: string}
+              - {name: category, label: Categoria, widget: select, options: [{label: Sutiã, value: sutia}, {label: Conjunto, value: conjunto}, {label: Body, value: body}, {label: Camisola, value: camisola}]}
+              - {name: price, label: Preço, widget: number, value_type: float, required: false}
+              - {name: sizes, label: Tamanhos, widget: select, multiple: true, options: [PP, P, M, G, GG, XG, "40", "42", "44", "46", "48"]}
+              - {name: colors, label: Cores, widget: list, required: false}
+              - {name: image, label: Foto (vertical 3x4), widget: image, required: false}
+              - {name: description, label: Descrição, widget: text, required: false}
+              - {name: composition, label: Composição, widget: string, required: false}
+              - {name: visible, label: Mostrar no site, widget: boolean, default: true}
